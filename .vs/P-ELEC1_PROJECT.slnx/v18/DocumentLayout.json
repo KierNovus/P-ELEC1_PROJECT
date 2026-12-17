@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\OneDrive\\Documents\\GitHub\\P-ELEC1_PROJECT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{62A4E236-9DFF-87D2-28F0-5E3C9712BECC}|P-ELEC1_PROJECT\\P-ELEC1_PROJECT.csproj|c:\\users\\lenovo\\onedrive\\documents\\github\\p-elec1_project\\p-elec1_project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62A4E236-9DFF-87D2-28F0-5E3C9712BECC}|P-ELEC1_PROJECT\\P-ELEC1_PROJECT.csproj|solutionrelative:p-elec1_project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62A4E236-9DFF-87D2-28F0-5E3C9712BECC}|P-ELEC1_PROJECT\\P-ELEC1_PROJECT.csproj|c:\\users\\lenovo\\onedrive\\documents\\github\\p-elec1_project\\p-elec1_project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{62A4E236-9DFF-87D2-28F0-5E3C9712BECC}|P-ELEC1_PROJECT\\P-ELEC1_PROJECT.csproj|solutionrelative:p-elec1_project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62A4E236-9DFF-87D2-28F0-5E3C9712BECC}|P-ELEC1_PROJECT\\P-ELEC1_PROJECT.csproj|c:\\users\\lenovo\\onedrive\\documents\\github\\p-elec1_project\\p-elec1_project\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62A4E236-9DFF-87D2-28F0-5E3C9712BECC}|P-ELEC1_PROJECT\\P-ELEC1_PROJECT.csproj|solutionrelative:p-elec1_project\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62A4E236-9DFF-87D2-28F0-5E3C9712BECC}|P-ELEC1_PROJECT\\P-ELEC1_PROJECT.csproj|c:\\users\\lenovo\\onedrive\\documents\\github\\p-elec1_project\\p-elec1_project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62A4E236-9DFF-87D2-28F0-5E3C9712BECC}|P-ELEC1_PROJECT\\P-ELEC1_PROJECT.csproj|solutionrelative:p-elec1_project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 270,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive\\Documents\\GitHub\\P-ELEC1_PROJECT\\P-ELEC1_PROJECT\\Form1.cs",
+              "RelativeDocumentMoniker": "P-ELEC1_PROJECT\\Form1.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive\\Documents\\GitHub\\P-ELEC1_PROJECT\\P-ELEC1_PROJECT\\Form1.cs",
+              "RelativeToolTip": "P-ELEC1_PROJECT\\Form1.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T03:13:00.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive\\Documents\\GitHub\\P-ELEC1_PROJECT\\P-ELEC1_PROJECT\\Form1.cs",
+              "RelativeDocumentMoniker": "P-ELEC1_PROJECT\\Form1.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive\\Documents\\GitHub\\P-ELEC1_PROJECT\\P-ELEC1_PROJECT\\Form1.cs [Design]",
+              "RelativeToolTip": "P-ELEC1_PROJECT\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T03:10:37.667Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive\\Documents\\GitHub\\P-ELEC1_PROJECT\\P-ELEC1_PROJECT\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "P-ELEC1_PROJECT\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive\\Documents\\GitHub\\P-ELEC1_PROJECT\\P-ELEC1_PROJECT\\Form1.Designer.cs",
+              "RelativeToolTip": "P-ELEC1_PROJECT\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T11:42:37.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\OneDrive\\Documents\\GitHub\\P-ELEC1_PROJECT\\P-ELEC1_PROJECT\\Program.cs",
+              "RelativeDocumentMoniker": "P-ELEC1_PROJECT\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\OneDrive\\Documents\\GitHub\\P-ELEC1_PROJECT\\P-ELEC1_PROJECT\\Program.cs",
+              "RelativeToolTip": "P-ELEC1_PROJECT\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T01:52:57.027Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
