@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P-ELEC1_PROJECT Demo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            max-width: 600px;
+            text-align: center;
+            animation: float 6 ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.2rem;
+        }
+
+        .card {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-top: 5px solid #667eea;
+        }
+
+        .feature {
+            margin: 20px 0;
+            padding: 15px;
+            background: white;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 5px 10px;
+            background: #667eea;
+            color: white;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin: 5px;
+        }
+
+        .logo {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border-radius: 10px;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">P</div>
+        <h1>P-ELEC1_PROJECT</h1>
+        <div class="subtitle">Electrical Project Management System</div>
+        
+        <div class="features">
+            <div class="card">
+                <h3>✨ What This Demo Shows</h3>
+                <p>This is a static website deployed via GitHub Pages, demonstrating the power of GitHub Actions automation.</p>
+            </div>
+            
+            <div class="feature">
+                <span class="badge">CI/CD</span>
+                <strong>Automated Builds</strong><br>
+                GitHub Actions compiles and tests your code on every push
+            </div>
+            
+            <div class="feature">
+                <span class="badge">Hosting</strong><br>
+                Free static hosting via GitHub Pages
+            </div>
+            
+            <div class="feature">
+                <span class="badge">Portfolio</strong><br>
+                Showcase your projects to the world
+            </div>
+        </div>
+        
+        <div style="margin-top: 30px; padding-top: 30px; border-top: 1px solid #eee;">
+            <p>📂 <strong>Source Code:</strong> <a href="https://github.com/KierNovus/P-ELEC1_PROJECT" target="_blank" style="color: #667eea;">GitHub Repository</a></p>
+            <p>🌐 <strong>Live Demo:</strong> <a href="https://kiernovus.github.io/P-ELEC1_PROJECT/" target="_blank" style="color: #667eea;">GitHub Pages</a></p>
+        </div>
+    </div>
+</body>
+</html>
